@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Notice Board</string>
+    <string name="login_title">Вхід в акаунт</string>
+    <string name="email_title">Електронна пошта</string>
+    <string name="password_title">Пароль</string>
+    <string name="auth_title">Увійти</string>
+    <string name="create_acc_title">Створення акаунта</string>
+    <string name="first_name_title">Ім\'я</string>
+    <string name="second_name_title">Прізвище</string>
+    <string name="password_confirm_title">Підтвердження пароля</string>
+    <string name="registration_title">Зареєструватися</string>
+    <string name="m_f_title">Стать (M або F)</string>
+    <string name="yyyy_mm_dd_title">Дата народження (YYYY-MM-DD)</string>
+    <string name="gender_title">Стать</string>
+    <string name="new_announcement_title">Нове оголошення</string>
+    <string name="title_title">Заголовок</string>
+    <string name="bio_title">Опис оголошення</string>
+    <string name="chose_pic_title">Обрати зображення</string>
+    <string name="create_title">Створити оголошення</string>
+</resources>
